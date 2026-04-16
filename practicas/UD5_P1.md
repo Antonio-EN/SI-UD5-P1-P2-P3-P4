@@ -61,3 +61,34 @@ La interfaz es enp0s3.
 **¿Existe una puerta de enlace configurada?**
 
 Sí, la puerta de enlace es 192.168.50.1, ya que aparece en la línea default via.
+
+# 3. Configuración del nombre de host
+
+### Consulta el nombre actual del sistema ejecutando: hostname
+
+![Screenshot del servidor](../images/7.png)
+
+![Screenshot del sistema](../images/8.png)
+
+El comando hostname nos da el nombre de la máquina, e indica su identificador en la red.
+
+### Servidor: sudo hostnamectl set-hostname srv01
+
+![Screenshot del servidor](../images/9.png)
+
+### Cliente: sudo hostnamectl set-hostname cli01
+
+![Screenshot del servidor](../images/10.png)
+
+El comando hostnamectl con el parámetro set-hostname establece un nuevo nombre para la máquina. [Documentación oficial](https://man7.org/linux/man-pages/man1/hostnamectl.1.html).
+
+# 4. Configuración de dirección IP estática
+
+### Edita el archivo de configuración de red: sudo nano /etc/netplan/01-netcfg.yaml Configura las direcciones IP según el esquema definido en el escenario.
+
+![Screenshot del servidor](../images/11.png)
+
+En ubuntu server 24 el fichero yaml se llama 50-cloud-init.yaml
+
+![Screenshot del servidor](../images/12.png)
+
